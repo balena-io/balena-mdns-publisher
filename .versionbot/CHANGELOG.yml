@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency lint-staged to v17.7.0
+      hash: 5ed1ba80d6a805e68dd7a6cf7f2881002f4deb50
+      body: |
+        Update lint-staged from 17.5.1 to 17.7.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 1.28.22
+  title: ""
+  date: 2026-12-16T12:35:41.452Z
+- commits:
     - subject: Update dependency @types/lodash to v4.17.28
       hash: 6a1b9633f33f9e2a4a62b07d889ebfbaa69eaf8b
       body: |
