@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency @types/lodash to v4.17.28
+      hash: 6a1b9633f33f9e2a4a62b07d889ebfbaa69eaf8b
+      body: |
+        Update @types/lodash from 4.17.24 to 4.17.28
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 1.28.21
+  title: ""
+  date: 2026-12-16T11:05:45.146Z
+- commits:
     - subject: Restore namespace import of balena-sdk
       hash: c3d9c574d7ee51b71225ed04bca0e5a9d250100a
       body: |
