@@ -1,4 +1,4 @@
-FROM balena/open-balena-base:22.1.2-s6-overlay@sha256:12f16a4fb3fc326800d760afda3b6d26773f4c703adf393595af431ddee00244 AS base
+FROM balena/open-balena-base:23.0.4-s6-overlay@sha256:613a6b167a17283db646f2316f9cc7e2d205dff717cdafa967a4ea68cd66d033 AS base
 
 # hadolint ignore=DL3008
 RUN apt-get update && \
