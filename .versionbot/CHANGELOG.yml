@@ -1,4 +1,31 @@
 - commits:
+    - subject: Update balena/open-balena-base Docker tag to v24
+      hash: 6fd0e5070274894763fcbd35d07d622e364d0c59
+      body: |
+        Update balena/open-balena-base from 23.0.4 to 24.0.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "configure-balena.sh: Drop ADMIN_HOST from default HOSTS_CONFIG"
+              hash: 15bfe7067d0474a77cbd023f65275bcfba245bf6
+              body: ""
+              footer:
+                Change-type: major
+                change-type: major
+                See: https://balena.fibery.io/Work/Project/3226
+                see: https://balena.fibery.io/Work/Project/3226
+              author: Thodoris Greasidis
+              nested: []
+          version: open-balena-base-24.0.0
+          title: ""
+          date: 2026-12-30T09:07:04.873Z
+  version: 1.28.25
+  title: ""
+  date: 2026-12-30T09:45:19.982Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v23
       hash: 29903f9d00c72efe07dbf1422b0cbf3c0759d726
       body: |

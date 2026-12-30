@@ -1,6 +1,6 @@
 {
   "name": "balena-mdns-publisher",
-  "version": "1.28.24",
+  "version": "1.28.25",
   "scripts": {
     "build": "tsc",
     "prettify": "balena-lint --fix src/ typings/",
@@ -56,6 +56,6 @@
     ]
   },
   "versionist": {
-    "publishedAt": "2026-12-30T09:31:26.275Z"
+    "publishedAt": "2026-12-30T09:45:21.299Z"
   }
 }
